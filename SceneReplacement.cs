@@ -1,1 +1,1 @@
-UnityEngine.SceneManagement.SceneManager.sceneLoaded += (s, m) => { if (s.name == "Homeland_1_E") { UnityEngine.SceneManagement.SceneManager.LoadScene("Tutorial", UnityEngine.SceneManagement.LoadSceneMode.Single); } }; UnityEngine.Debug.Log("Scene replacement has been enabled.");
+UnityEngine.SceneManagement.SceneManager.sceneLoaded += (s, m) => { if (s.name == "Waltz_1_E") { UnityEngine.SceneManagement.SceneManager.LoadScene("Tutorial", UnityEngine.SceneManagement.LoadSceneMode.Single); } }; UnityEngine.Debug.Log("Scene replacement has been enabled.");
